@@ -92,7 +92,7 @@ function init() {
     root.classList.add('js');
 
     document
-      .querySelectorAll('main section:not(.hero) h2, .section-intro, .timeline li, .experience-head, .experience > p, .experience h4, .apports li, .projet-link, .skill-group, .contact-list, #cv p, #qui-suis-je > p, .note')
+      .querySelectorAll('main section:not(.hero) h2, .section-intro, .timeline li, .experience-head, .experience > p, .experience h4, .apports li, .projet-link, .skill-group, .contact-list, #cv p, #qui-suis-je > p, #metier > p, .points-cles li, .table-scroll, .note')
       .forEach((el) => el.classList.add('reveal'));
 
     const observer = new IntersectionObserver((entries) => {

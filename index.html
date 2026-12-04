@@ -7,8 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="script.js?v=3" defer></script>
 </head>
 <body>
 
@@ -18,6 +18,8 @@
     <a href="#qui-suis-je">Mon profil</a>
     <a href="#experiences">Expériences</a>
     <a href="#benevolat">Engagements</a>
+    <a href="#synthese">Synthèse</a>
+    <a href="#metier">Métier visé</a>
     <a href="#competences">Compétences</a>
     <a href="#cv">CV</a>
   </nav>
@@ -29,8 +31,8 @@
     <p class="hero-eyebrow">Carnet de compétences</p>
     <h1>Bonjour, je suis Yanis.</h1>
     <p class="hero-sub">
-      Étudiant ingénieur en cybersécurité à l'ESAIP. Ce site retrace mes expériences et les
-      compétences que j'en ai tirées, dans le cadre de mon carnet de compétences.
+      Étudiant ingénieur en cybersécurité à l’ESAIP. Ce site retrace mes projets, mes expériences
+      et les compétences que j’en ai tirées.
     </p>
     <div class="hero-links">
       <a class="btn-primary" href="#cv">Voir mon CV</a>
@@ -39,26 +41,26 @@
   </section>
 
   <section id="qui-suis-je">
-    <h2>Qui suis-je ?</h2>
+    <h2>Qui suis-je&nbsp;?</h2>
     <p>
-      Je m'appelle Yanis Gobin, étudiant en cycle ingénieur à l'ESAIP,
+      Je m’appelle Yanis Gobin, étudiant en cycle ingénieur à l’ESAIP,
       en Informatique et Réseaux.
       Après un cycle préparatoire intégré,
       je me spécialise en cybersécurité, avec un attrait particulier pour tout
       ce qui touche à la sécurisation des réseaux et à la gestion des incidents.
     </p>
     <p>
-      Je m'intéresse aux nouvelles technologies depuis le collège, où j'ai participé en équipe
-      au concours de cryptographie AlKindi. C'est cette première approche de la sécurité de
-      l'information qui m'a donné envie de m'orienter vers la cybersécurité.
+      Je m’intéresse aux nouvelles technologies depuis le collège, où j’ai participé en équipe
+      au concours de cryptographie AlKindi. C’est cette première approche de la sécurité de
+      l’information qui m’a donné envie de m’orienter vers la cybersécurité.
     </p>
     <ul class="timeline">
       <li>
-        <span class="periode">2025 – 2028</span>
+        <span class="periode">2025 - 2028</span>
         <span class="intitule">ESAIP - Cycle ingénieur, spécialisation cybersécurité</span>
       </li>
       <li>
-        <span class="periode">2023 – 2025</span>
+        <span class="periode">2023 - 2025</span>
         <span class="intitule">ESAIP - Cycle préparatoire, informatique et réseaux</span>
       </li>
       <li>
@@ -69,23 +71,58 @@
   </section>
 
   <section id="experiences">
-    <h2>Expériences professionnelles</h2>
+    <h2>Projets et expériences professionnelles</h2>
+
+    <article class="experience">
+      <div class="experience-head">
+        <h3>Application Android de coaching sportif</h3>
+        <span class="lieu">Projet de développement · Java (API Google Pose Landmarker)</span>
+      </div>
+      <p>
+        Développement en Java d’une application mobile Android permettant d’analyser la morphologie
+        d’un utilisateur à partir d’une photo, afin de lui proposer automatiquement une séance de
+        sport personnalisée.
+      </p>
+      <p>
+        J’ai conçu la logique de traitement des points clés détectés sur l’image et le moteur de
+        recommandation des exercices.
+      </p>
+      <ul class="apports">
+        <li>Intégration de l’API Google Pose Landmarker pour extraire les coordonnées des articulations sur une photo</li>
+        <li>Calcul des proportions corporelles (ratios épaules, hanches, taille) à partir des repères détectés</li>
+        <li>Génération d’une séance d’entraînement adaptée à la morphologie identifiée et aux objectifs de l’utilisateur</li>
+      </ul>
+
+      <h4>Compétences développées et mises en œuvre</h4>
+      <ul class="apports">
+        <li>Développement d’une application mobile Android en Java</li>
+        <li>Intégration d’une API de vision par ordinateur (Google Pose Landmarker)</li>
+        <li>Traitement des coordonnées récupérées et logique de tri des exercices</li>
+      </ul>
+
+      <h4>Compétences métiers</h4>
+      <ul class="apports">
+        <li>Concevoir et développer une application répondant à un besoin</li>
+        <li>Intégrer des services externes (API, authentification et base de données Firebase)</li>
+      </ul>
+    </article>
+
     <article class="experience">
       <div class="experience-head">
         <h3>Volontaire européen</h3>
         <span class="lieu">Jimbolia, Roumanie · juin et juillet 2026</span>
       </div>
       <p>
-        Dans le cadre du Corps Européen de Solidarité (CES), j'ai intégré une équipe de 20 volontaires
-        internationaux au sein de l'association GAL Banat Vest. Le projet principal a consisté à
-        monter une exposition sur l'histoire de l'usine locale de briques (usine Bohn) et sur la
+        Dans le cadre du Corps Européen de Solidarité (CES), j’ai intégré une équipe de 20 volontaires
+        internationaux au sein de l’association GAL Banat Vest. Le projet principal a consisté à
+        monter une exposition sur l’histoire de l’usine locale de briques (usine Bohn) et sur la
         ville de Jimbolia.
       </p>
       <ul class="apports">
-        <li>Construction en équipe de 17 structures faites main (bois, briques, piliers, un mur) pour reconstituer le procédé de fabrication de l'époque</li>
+        <li>Construction en équipe de 17 structures faites main (bois, briques, piliers, un mur) pour reconstituer le procédé de fabrication de l’époque</li>
         <li>Fabrication de briques selon la méthode traditionnelle</li>
-        <li>Manutention et exposition d'œuvres historiques, mise en place et affichage des contenus</li>
-        <li>Visites de l'ancienne usine de Kikinda (Serbie) et de la ville de Jimbolia</li>
+        <li>Manutention et exposition d’œuvres historiques, mise en place et affichage des contenus</li>
+        <li>Visites de l’ancienne usine de Kikinda (Serbie) et de la ville de Jimbolia</li>
         <li>Vie en communauté avec 10 autres volontaires dans un ancien internat</li>
       </ul>
 
@@ -100,73 +137,73 @@
       <h4>Compétences métiers</h4>
       <ul class="apports">
         <li>Communiquer avec son équipe, en anglais</li>
-        <li>Pratiquer l'anglais en contexte professionnel (niveau C1)</li>
+        <li>Pratiquer l’anglais en contexte professionnel (niveau C1)</li>
       </ul>
     </article>
 
     <article class="experience">
       <div class="experience-head">
-        <h3>Projet de sécurisation d'un réseau</h3>
+        <h3>Projet de sécurisation d’un réseau</h3>
         <span class="lieu">ESAIP, cycle préparatoire · GNS3</span>
       </div>
       <p>
-        Projet de groupe réalisé en cycle préparatoire sur GNS3 : construire un réseau local puis le
-        sécuriser, chaque membre de l'équipe prenant en charge une partie de la sécurité (pare-feu
-        pfSense, détection d'intrusion avec Snort, supervision avec Nagios, accès VPN à distance).
+        Projet de groupe réalisé en cycle préparatoire sur GNS3&nbsp;: construire un réseau local puis le
+        sécuriser, chaque membre de l’équipe prenant en charge une partie de la sécurité (pare-feu
+        pfSense, détection d’intrusion avec Snort, supervision avec Nagios, accès VPN à distance).
       </p>
       <p>
-        J'ai d'abord construit et configuré le réseau pour que toute l'équipe puisse travailler
-        dessus, puis j'ai mis en place et configuré le pare-feu pfSense.
+        J’ai d’abord construit et configuré le réseau pour que toute l’équipe puisse travailler
+        dessus, puis j’ai mis en place et configuré le pare-feu pfSense.
       </p>
       <ul class="apports">
         <li>Création du réseau sous GNS3, base commune du projet</li>
         <li>Cartographie du réseau</li>
-        <li>Mise en place d'un pare-feu pfSense et d'une DMZ</li>
+        <li>Mise en place d’un pare-feu pfSense et d’une DMZ</li>
       </ul>
 
       <h4>Compétences développées et mises en œuvre</h4>
       <ul class="apports">
-        <li>Création et configuration d'un réseau</li>
+        <li>Création et configuration d’un réseau</li>
         <li>Segmentation du réseau avec une DMZ</li>
-        <li>Mise en place et configuration d'un pare-feu (pfSense)</li>
+        <li>Mise en place et configuration d’un pare-feu (pfSense)</li>
         <li>Fournir une base technique commune dont dépendait le travail des autres membres</li>
         <li>Travail en équipe avec répartition des parties</li>
       </ul>
 
       <h4>Compétences métiers</h4>
       <ul class="apports">
-        <li>Définir l'architecture d'un réseau informatique</li>
-        <li>Installer et configurer des solutions de sécurisation d'un réseau informatique</li>
+        <li>Définir l’architecture d’un réseau informatique</li>
+        <li>Installer et configurer des solutions de sécurisation d’un réseau informatique</li>
       </ul>
     </article>
 
     <article class="experience">
       <div class="experience-head">
-        <h3>Projet de simulation et contrôle d'une fraiseuse industrielle</h3>
+        <h3>Projet de simulation et contrôle d’une fraiseuse industrielle</h3>
         <span class="lieu">SeAMK, Finlande · semestre Erasmus</span>
       </div>
       <p>
-        Projet réalisé en groupe à Seinäjoki lors de mon semestre Erasmus en Finlande :
-        configuration, simulation et contrôle d'une fraiseuse industrielle à l'aide du
+        Projet réalisé en groupe à Seinäjoki lors de mon semestre Erasmus en Finlande&nbsp;:
+        configuration, simulation et contrôle d’une fraiseuse industrielle à l’aide du
         logiciel TwinCAT (Beckhoff). Le projet avait pour objectifs la modélisation graphique
         des axes et coordonnées de la machine, la configuration manuelle des vitesses
-        et positions des axes en temps réel, ainsi que l'implémentation d'un système de
-        changement d'outil.
+        et positions des axes en temps réel, ainsi que l’implémentation d’un système de
+        changement d’outil.
       </p>
       <p>
-        J'étais en charge de la logique des axes et moteurs, de la gestion des vitesses et
-        positions des axes, ainsi que de l'interface graphique (IHM).
+        J’étais en charge de la logique des axes et moteurs, de la gestion des vitesses et
+        positions des axes, ainsi que de l’interface graphique (IHM).
       </p>
       <ul class="apports">
         <li>Axes fonctionnels en mode automatique et en mode manuel</li>
-        <li>Repère 2D dans l'interface pour visualiser le déplacement du point en temps réel</li>
+        <li>Repère 2D dans l’interface pour visualiser le déplacement du point en temps réel</li>
       </ul>
 
       <h4>Compétences développées et mises en œuvre</h4>
       <ul class="apports">
-        <li>Programmation d'automates industriels (TwinCAT)</li>
-        <li>Développement d'une interface homme-machine (IHM)</li>
-        <li>Vérification du fonctionnement des axes dans deux modes d'utilisation</li>
+        <li>Programmation d’automates industriels (TwinCAT)</li>
+        <li>Développement d’une interface homme-machine (IHM)</li>
+        <li>Vérification du fonctionnement des axes dans deux modes d’utilisation</li>
         <li>Travail en équipe internationale</li>
       </ul>
 
@@ -174,29 +211,29 @@
       <ul class="apports">
         <li>Développer une solution logicielle qui respecte le cahier des charges</li>
         <li>Vérifier et valider une solution logicielle</li>
-        <li>Compréhension du fonctionnement d'un outil de chaîne de production</li>
+        <li>Compréhension du fonctionnement d’un outil de chaîne de production</li>
       </ul>
     </article>
   </section>
 
   <section id="benevolat">
     <h2>Engagements bénévoles</h2>
-    <p class="section-intro">2026-2027</p>
+    <p class="section-intro">Année 2026-2027</p>
 
     <article class="experience">
       <div class="experience-head">
-        <h3>Secrétaire à Innov'Lab</h3>
-        <span class="lieu">ESAIP, Saint-Barthélemy-d'Anjou · 2025 – en cours</span>
+        <h3>Secrétaire à Innov’Lab</h3>
+        <span class="lieu">ESAIP, Saint-Barthélemy-d’Anjou · 2025 - en cours</span>
       </div>
       <p>
-        Innov'Lab est une association étudiante de l'ESAIP qui accompagne les élèves dans leurs
-        projets. Je me suis engagé comme vice-secrétaire (2025-2026), puis j'ai pris le poste de
+        Innov’Lab est une association étudiante de l’ESAIP qui accompagne les élèves dans leurs
+        projets. Je me suis engagé comme vice-secrétaire (2025-2026), puis j’ai pris le poste de
         secrétaire cette année.
       </p>
       <ul class="apports">
-        <li>Remise en état d'une borne d'arcade mise à disposition des élèves du campus : démontage, ponçage, peinture et remontage (la reconfiguration n'était pas ma partie)</li>
-        <li>Création d'un site WordPress pour les blogs Erasmus des élèves : j'ai surtout pris en charge l'esthétique et la mise en forme des pages, ainsi que la FAQ et les réponses aux questions des étudiants et professeurs</li>
-        <li>Projets étudiants de home-lab sur un serveur privé, et de projets low-tech</li>
+        <li>Remise en état d’une borne d’arcade mise à disposition des élèves du campus&nbsp;: démontage, ponçage, peinture et remontage</li>
+        <li>Création d’un site WordPress pour les blogs Erasmus des élèves&nbsp;: esthétique et mise en forme des pages, FAQ et réponses aux questions des étudiants</li>
+        <li>Accompagnement de projets étudiants de home-lab sur un serveur privé, et de projets low-tech</li>
       </ul>
 
       <h4>Compétences développées et mises en œuvre</h4>
@@ -208,12 +245,12 @@
 
       <h4>Compétences métiers</h4>
       <ul class="apports">
-        <li>Communiquer avec son équipe, à l'oral et à l'écrit</li>
+        <li>Communiquer en équipe, à l’oral et à l’écrit</li>
         <li>Rédiger des comptes-rendus et des dossiers liés aux projets</li>
         <li>Communiquer avec les utilisateurs (étudiants, professeurs)</li>
       </ul>
 
-      <a class="projet-link" href="https://www.linkedin.com/company/innov-lab-esaip/" target="_blank" rel="noopener">Voir Innov'Lab sur LinkedIn</a>
+      <a class="projet-link" href="https://www.linkedin.com/company/innov-lab-esaip/" target="_blank" rel="noopener">Voir Innov’Lab sur LinkedIn</a>
     </article>
 
     <p class="note">
@@ -221,17 +258,44 @@
     </p>
   </section>
 
+  <section id="synthese">
+    <h2>Synthèse des compétences développées</h2>
+    <ul class="points-cles">
+      <li><strong>Technique</strong>Configuration et sécurisation d’un réseau (GNS3, pfSense), développement Java/Android avec vision par ordinateur, programmation d’automates et d’interfaces, création de pages web.</li>
+      <li><strong>Collectif</strong>Travail en équipe dans des contextes variés&nbsp;: projet de groupe, équipe internationale, volontariat, association étudiante.</li>
+      <li><strong>International</strong>Communication en anglais au quotidien et travail avec des équipes de plusieurs pays en Roumanie et en Finlande (niveau C1).</li>
+    </ul>
+  </section>
+
+  <section id="metier">
+    <h2>Le métier que je vise</h2>
+    <p>
+      Je m’oriente vers un poste d’<strong>ingénieur cybersécurité orienté infrastructure et réseaux</strong>
+      (architecture sécurisée, défense périmétrique ou réponse aux incidents). Ce qui m’attire dans ce
+      domaine, c’est le côté concret et technique&nbsp;: comprendre comment une infrastructure est montée,
+      comment elle peut être attaquée et comment la protéger efficacement.
+    </p>
+    <p>
+      J’ai déjà pratiqué la segmentation réseau (VLAN, DMZ, pare-feu pfSense) et la gestion des droits
+      avec Active Directory. Pour la suite de mon cursus et mes prochains stages, je cherche surtout à
+      approfondir ce que je n’ai pas encore mis en œuvre moi-même en conditions réelles&nbsp;:
+    </p>
+    <ul class="apports">
+      <li><strong>Détection et supervision&nbsp;:</strong> déployer et configurer des sondes IDS/IPS (comme Snort) et centraliser des logs pour analyser des alertes.</li>
+      <li><strong>Audit technique et tests d’intrusion&nbsp;:</strong> pratiquer l’offensive pour mieux anticiper les scénarios d’attaque.</li>
+    </ul>
+  </section>
+
   <section id="competences">
     <h2>Compétences</h2>
-    <p class="section-intro">Les outils et technologies que j'utilise, et où je m'en suis servi.</p>
     <div class="skills-grid">
       <div class="skill-group">
         <h3>Développement</h3>
         <ul class="tags">
+          <li>Java<span class="ctx">Android (Pose Landmarker), JDBC, JPA</span></li>
           <li>Python<span class="ctx">Machine Learning, notebooks Colab</span></li>
-          <li>Java<span class="ctx">Accès aux données (JDBC, JPA)</span></li>
           <li>SQL<span class="ctx">Accès aux données</span></li>
-          <li>MATLAB<span class="ctx">Traitement d'image</span></li>
+          <li>MATLAB<span class="ctx">Traitement d’image</span></li>
           <li>C</li>
           <li>JavaScript</li>
         </ul>
@@ -251,9 +315,10 @@
         <h3>Outils</h3>
         <ul class="tags">
           <li>GNS3<span class="ctx">Projet de sécurisation réseau</span></li>
+          <li>Android Studio<span class="ctx">MediaPipe / Pose Landmarker</span></li>
           <li>Packet Tracer<span class="ctx">Cours de réseau</span></li>
           <li>TwinCAT<span class="ctx">Projet fraiseuse, SeAMK</span></li>
-          <li>WordPress<span class="ctx">Innov'Lab</span></li>
+          <li>WordPress<span class="ctx">Innov’Lab</span></li>
           <li>Git<span class="ctx">Module DevOps</span></li>
           <li>Wireshark</li>
           <li>Docker</li>
@@ -264,7 +329,7 @@
 
   <section id="cv">
     <h2>CV</h2>
-    <p>Mon CV à jour est disponible ici :</p>
+    <p>Mon CV à jour est disponible ici&nbsp;:</p>
     <a class="btn-primary" href="CV_Yanis_Gobin.pdf" download="CV_Yanis_Gobin.pdf">Télécharger mon CV (PDF)</a>
   </section>
 
